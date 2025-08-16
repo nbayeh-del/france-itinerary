@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nathan’s France Travel Itinerary – 6 Days</title>
+  <meta name="description" content="A polished 6‑day France (Paris + Versailles) itinerary website for Year 9 Commerce. Includes budget, currency conversion, activities, legal/cultural advice, contacts, and APA bibliography." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-0:#f8fafc; --bg-1:#ffffff; --ink:#0f172a; --muted:#475569;
+      --brand:#2563eb; --brand-2:#db2777; --line:#e2e8f0; --ok:#16a34a; --warn:#dc2626;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#eff6ff 0%, #fff1f2 100%);}    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    header.sticky{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--line);z-index:40}
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{font-size:.95rem;color:#111827}
+    .hero{padding:28px 0 12px}
+    .card{background:var(--bg-1);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 20px rgba(2,6,23,.04);padding:20px}
+    h1{font-size:1.6rem;margin:0}
+    h2{font-size:1.4rem;margin:0}
+    .title{display:flex;align-items:center;gap:10px}
+    .pill{display:inline-block;background:#f1f5f9;border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem;margin:2px 6px 0 0}
+    section{scroll-margin-top:84px;padding:28px 0}
+    .grid{display:grid;gap:16px}
+    @media(min-width:900px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:1fr 1fr 1fr}}
+    .muted{color:var(--muted)}
+    .divider{height:1px;background:var(--line);margin:10px 0}
+    .kpi{border:1px solid var(--line);border-radius:14px;padding:14px;width:100%}
+    .kpi .v{font-weight:800;font-size:1.35rem}
+    .list{list-style:disc;margin-left:18px}
+    table{width:100%;border-collapse:collapse}
+    th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;font-size:.95rem}
+    th{font-weight:700}
+    .budget-ok{color:var(--ok);font-weight:700}
+    .budget-bad{color:var(--warn);font-weight:700}
+    input[type=number]{width:100%;padding:10px;border:1px solid var(--line);border-radius:12px}
+    .small{font-size:.85rem}
+    footer{padding:32px 0;color:var(--muted)}
+    /* Print */
+    @media print{
+      header, .rate-box, .note, .small a{display:none !important}
+      body{background:#fff}
+      section{page-break-inside:avoid}
+      a{color:#000}
+    }
+  </style>
+</head>
+<body>
+  <header class="sticky">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0;">
+      <div class="title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12a10 10 0 1 0 20 0A10 10 0 0 0 2 12Zm10-9c2.9 2.5 4.7 6.4 4.9 9H7.1C7.3 9.4 9.1 5.5 12 3Zm0 18c-2.9-2.5-4.7-6.4-4.9-9h9.8c-.2 2.6-2 6.5-4.9 9Z" stroke="#111827" stroke-width="1.3"/></svg>
+        <h1>Nathan’s 6‑Day France Getaway (Paris + Versailles)</h1>
+      </div>
+      <nav class="small">
+        <a href="#itinerary">Itinerary</a>
+        <a href="#transport">Transport</a>
+        <a href="#budget">Budget</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#problems">Problems</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#bibliography">Bibliography</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero">
+      <div class="card">
+        <div class="grid grid-2" style="align-items:center">
+          <div>
+            <h2 style="font-size:2rem;font-weight:800;margin:0 0 8px">Paris Culture, Food & Icons</h2>
+            <p class="muted">Target audience: <b>two travellers aged 18–25</b>. Flexible 5–6 day plan with 3+ activities, two accommodations, and free time. Budget cap: <b>$6,000 per person</b> (<b>$12,000</b> for two).</p>
+            <div>
+              <span class="pill">Season: Spring/Autumn</span>
+              <span class="pill">Language: French</span>
+              <span class="pill">Currency: Euro (€)</span>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:flex-end">
+            <div class="kpi">
+              <div class="small muted">Flights (est. roundtrip, 2 people)</div>
+              <div class="v" id="kpiFlights">$4,400 AUD</div>
+              <div class="small muted">Sydney ⇄ Paris, economy, 1‑stop (adjust as quoted)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Itinerary -->
+    <section id="itinerary">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Daily Itinerary</h2></div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Day 1 – Depart Sydney → Paris</h3>
+            <p class="muted">Overnight long‑haul (1 stop). Pack essentials in carry‑on; download offline maps.</p>
+            <div class="small"><span class="pill">Check‑in online</span><span class="pill">Seats together</span><span class="pill">Travel insurance</span></div>
+          </div>
+          <div class="card">
+            <h3>Day 2 – Arrive • Check‑in (Left Bank)</h3>
+            <p class="muted">Seine stroll & Pont Neuf sunset. Evening crêpes at Breizh Café. Optional Louvre highlights tour (fast‑track).</p>
+            <div class="small"><span class="pill">Activity: Louvre Highlights</span><span class="pill">Dining: Crêperie</span></div>
+          </div>
+          <div class="card">
+            <h3>Day 3 – Icons Day</h3>
+            <p class="muted">Morning café & croissants. Afternoon Eiffel Tower summit, then Seine cruise at golden hour. Bistro lunch near the tower.</p>
+            <div class="small"><span class="pill">Eiffel + Seine cruise</span><span class="pill">Dining: Bistro du 7ème</span></div>
+          </div>
+          <div class="card">
+            <h3>Day 4 – Versailles Day Trip</h3>
+            <p class="muted">RER C to Versailles. Tour palace & gardens; picnic or Angelina on return.</p>
+            <div class="small"><span class="pill">Versailles Palace & Gardens</span><span class="pill">Angelina tea</span></div>
+          </div>
+          <div class="card">
+            <h3>Day 5 – Montmartre Flavours + Free Time</h3>
+            <p class="muted">Food walk in Montmartre; shopping or extra museum. Dinner at Bouillon Chartier.</p>
+            <div class="small"><span class="pill">Montmartre food walk</span><span class="pill">Bouillon Chartier</span></div>
+          </div>
+          <div class="card">
+            <h3>Day 6 – Leisure + Return Flight</h3>
+            <p class="muted">Luxembourg Gardens stroll. Check out, train to CDG, fly home.</p>
+            <div class="small"><span class="pill">Souvenirs</span><span class="pill">VAT refund (if eligible)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transport -->
+    <section id="transport">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Transport & Logistics</h2></div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Flights</h3>
+            <div class="divider"></div>
+            <p class="small"><b>Sydney (SYD)</b> → <b>Paris (CDG)</b> (Day 1). Overnight, 1 stop via major hub.</p>
+            <p class="small">Return (Day 6): Overnight, 1 stop.</p>
+            <div class="divider"></div>
+            <p class="small"><b>Estimated (2 people):</b> <span id="flightsAud">$4,400 AUD</span></p>
+          </div>
+          <div class="card">
+            <h3>Stays</h3>
+            <div class="divider"></div>
+            <p class="small"><b>Left Bank Boutique Hotel</b> – Saint‑Germain • 3 nights • €220/night • Walkable to Louvre/Seine.</p>
+            <p class="small"><b>Opera District Design Hotel</b> – 9th Arr. • 2 nights • €210/night • Near shopping & Opéra.</p>
+          </div>
+          <div class="card">
+            <h3>Local Transport</h3>
+            <div class="divider"></div>
+            <ul class="list small">
+              <li><b>Metro/RER:</b> Navigo Easy or carnet of tickets.</li>
+              <li><b>RER C:</b> Direct to Versailles Château Rive Gauche.</li>
+              <li><b>TGV (optional):</b> For day trips like Reims or Lyon.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Budget -->
+    <section id="budget">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Budget & Currency</h2></div>
+        <div class="card">
+          <div class="grid grid-3">
+            <div>
+              <h3>Planned Costs (for 2 people)</h3>
+              <div class="divider"></div>
+              <div class="small" id="costRows"></div>
+              <div class="divider"></div>
+              <div class="small" style="display:flex;justify-content:space-between;font-weight:700">
+                <span>Total in EUR</span><span id="totalEur"></span>
+              </div>
+            </div>
+            <div>
+              <h3>Convert to AUD</h3>
+              <div class="divider"></div>
+              <label class="small muted">EUR → AUD rate</label>
+              <input type="number" id="rate" step="0.01" value="1.65" />
+              <div class="small muted" style="margin-top:8px">Converted (stays + activities + dining):</div>
+              <div style="font-weight:800;font-size:1.25rem" id="audConverted">$0 AUD</div>
+              <div class="small muted">Tip: Update the rate to match current markets.</div>
+            </div>
+            <div>
+              <h3>Trip Summary vs Budget</h3>
+              <div class="divider"></div>
+              <div class="small" style="display:flex;justify-content:space-between"><span>Flights (AUD)</span><span id="sumFlights"></span></div>
+              <div class="small" style="display:flex;justify-content:space-between"><span>On‑ground (AUD)</span><span id="sumGround"></span></div>
+              <div class="divider"></div>
+              <div class="small" style="display:flex;justify-content:space-between;font-weight:800"><span>Grand Total (2 people)</span><span id="grandTotal"></span></div>
+              <div class="small" id="budgetFlag" style="margin-top:6px"></div>
+            </div>
+          </div>
+        </div>
+        <p class="small muted note">*All prices are estimates/placeholders for assessment purposes. Replace with live quotes and save links for your bibliography.</p>
+      </div>
+    </section>
+
+    <!-- Experiences -->
+    <section id="experiences">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Tours, Day Trips & Dining</h2></div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Booked Activities</h3>
+            <ul class="list small">
+              <li><b>Day 2:</b> Louvre Museum Fast‑Track Tour — €75 pp (10:00–13:00, 1st Arr.).</li>
+              <li><b>Day 3:</b> Eiffel Tower Summit + Seine River Cruise — €85 pp (15:00–19:30).</li>
+              <li><b>Day 4:</b> Day Trip to Versailles — €65 pp (09:00–16:00 via RER C).</li>
+              <li><b>Day 5:</b> Montmartre Food Walk — €55 pp (11:00–14:00).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Cultural Dining</h3>
+            <ul class="list small">
+              <li><b>Day 2:</b> Crêperie Breizh Café — ~€28 pp (dinner, casual).</li>
+              <li><b>Day 3:</b> Bistro du 7ème — ~€32 pp (lunch, classic bistro).</li>
+              <li><b>Day 4:</b> Angelina — ~€18 pp (afternoon tea, famous hot chocolate).</li>
+              <li><b>Day 5:</b> Bouillon Chartier — ~€24 pp (dinner, great value, no reservations).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problems -->
+    <section id="problems">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Travel Problems: Legal & Cultural</h2></div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Legal (≈300 words)</h3>
+            <div class="divider"></div>
+            <p class="small muted">
+              Before you leave, check Australia’s SmartTraveller advisory for France and register your trip. Travel
+              insurance is essential; keep digital and paper copies of your passport and policy. In France you are
+              expected to carry identification and present it to authorities if requested. Public transport fare
+              evasion is taken seriously and spot checks occur on the Metro and RER; keep your validated ticket until
+              you exit. France maintains strict rules on drones and weapons (including certain knives and sprays), as
+              well as smoking bans in enclosed public places. Public drinking is regulated by local by‑laws that can
+              vary by arrondissement. Photography around sensitive government or security sites may be restricted; obey
+              signage and instructions from police.\n\n
+              If you are the victim of theft or assault, prioritise safety and do not resist. Call <b>112</b> for
+              emergencies or <b>17</b> to reach the Police. File a police report (<i>déclaration</i>) promptly, as most
+              insurers require it for claims. For medical emergencies call <b>15</b> (SAMU). If your passport is lost or
+              stolen, contact the <b>Australian Embassy in Paris</b> for an emergency travel document and guidance on
+              reporting requirements. French law presumes you will cooperate with lawful directions from officials; be
+              calm, respectful, and ask for an interpreter if needed. Laws and penalties can differ from Australia—drug
+              offences and assault on officials carry severe penalties. Carry proof of accommodation and onward travel
+              for ID checks, and keep the international support numbers for your bank and airline to block cards or
+              change flights quickly. Always read the full conditions on tickets and tours; late arrival can void entry
+              with no refund. Finally, keep backups of tickets, bookings and ID in secure cloud storage accessible from
+              any device.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Cultural (≈250 words)</h3>
+            <div class="divider"></div>
+            <p class="small muted">
+              A little French etiquette goes a long way. Begin interactions with <i>Bonjour</i> or <i>Bonsoir</i>
+              before asking a question, and use <i>s’il vous plaît</i> and <i>merci</i>. With strangers, default to the
+              polite <i>vous</i> rather than <i>tu</i>. In cafés, it’s normal to sit, order and enjoy the atmosphere—no
+              need to rush. Tipping is modest because service is included; rounding up or leaving small change is
+              appreciated but not required. Dress is generally smart‑casual: cover shoulders in churches and avoid
+              beachwear away from pools. On public transport, speak quietly, keep bags close and give up priority seats
+              when needed. Pickpocketing can occur in crowded areas around major sights; keep valuables secure and avoid
+              displaying phones and wallets near train doors.\n\n
+              Common faux pas include eating on the Metro, handling market produce without permission, and skipping
+              basic greetings with shop staff. Many Parisians speak some English, but opening in French shows respect
+              and usually leads to friendlier service. When dining, expect multi‑course pacing; asking for the bill
+              (<i>l’addition s’il vous plaît</i>) ends the meal. If invited to a home, bring a small gift and arrive a
+              few minutes late rather than early. Sunday trading hours can be limited in some districts, and lunch
+              breaks are often observed outside tourist zones. Learn a handful of phrases and numbers for tickets and
+              prices, and download offline maps. Above all, observe and mirror local cues—Paris rewards curiosity,
+              politeness and patience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Key Contacts (5–6)</h2></div>
+        <div class="card">
+          <div style="overflow-x:auto">
+            <table>
+              <thead>
+                <tr><th>Organisation</th><th>What they help with</th><th>Phone</th><th>Address</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Emergency Services (EU)</td><td>Police/Fire/Ambulance</td><td>112</td><td>Nationwide</td></tr>
+                <tr><td>Police (France)</td><td>Non‑emergency police</td><td>17</td><td>Nationwide</td></tr>
+                <tr><td>SAMU (Medical)</td><td>Medical emergencies</td><td>15</td><td>Nationwide</td></tr>
+                <tr><td>Australian Embassy, Paris</td><td>Consular assistance, lost passport</td><td>+33 1 40 59 33 00</td><td>4 Rue Jean Rey, 75015 Paris</td></tr>
+                <tr><td>Hotel Front Desk(s)</td><td>Local directions, bookings, issues</td><td>See hotel</td><td>On site</td></tr>
+                <tr><td>Airline 24/7</td><td>Flight changes, delays, baggage</td><td>App/Hotline</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="small muted">Save these in your phone and share with a trusted contact. Confirm details before travel.</p>
+      </div>
+    </section>
+
+    <!-- Bibliography -->
+    <section id="bibliography">
+      <div class="container">
+        <div class="title" style="margin-bottom:8px"><h2>Bibliography (APA)</h2></div>
+        <div class="card">
+          <ul class="small">
+            <li>Australian Government. (2025). <i>France travel advice – Smartraveller</i>. https://www.smartraveller.gov.au</li>
+            <li>RATP Group. (2025). <i>Paris Metro & RER maps and fares</i>. https://www.ratp.fr</li>
+            <li>Musée du Louvre. (2025). <i>Plan your visit</i>. https://www.louvre.fr</li>
+            <li>Société d’Exploitation de la Tour Eiffel. (2025). <i>Official visitor information</i>. https://www.toureiffel.paris</li>
+            <li>Établissement public du château, du musée et du domaine national de Versailles. (2025). <i>Tickets & visit</i>. https://en.chateauversailles.fr</li>
+            <li>Embassy of Australia, Paris. (2025). <i>Consular services</i>. https://france.embassy.gov.au</li>
+            <li>SNCF. (2025). <i>Trains in France</i>. https://www.sncf.com</li>
+          </ul>
+          <p class="small muted">Replace with the exact pages you used and add access dates if required by your teacher.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="pill">Audience: 18–25</div>
+      <div class="pill">Length: 5–6 days</div>
+      <div class="pill">Budget: $6,000 pp</div>
+      <div class="pill">Country: France</div>
+      <p style="margin-top:10px">© Nathan — Year 9 Commerce | This site is for an assessment and uses estimated prices. Verify details before travel.</p>
+    </div>
+  </footer>
+
+  <script>
+    // --- Data (edit freely) ---
+    const PEOPLE = 2;
+    const FLIGHT_AUD_PER_PERSON_ROUNDTRIP = 2200; // change to your quoted price
+    const STAYS = [
+      { name: "Left Bank Boutique Hotel", nights: 3, perNightEUR: 220 },
+      { name: "Opera District Design Hotel", nights: 2, perNightEUR: 210 },
+    ];
+    // activity & dining prices are per person
+    const ACTIVITIES_EUR_PER_PERSON = [75, 85, 65, 55]; // Louvre, Eiffel+Cruise, Versailles, Food walk
+    const DINING_EUR_PER_PERSON = [28, 32, 18, 24];     // Breizh, Bistro, Angelina, Chartier
+
+    // --- Helpers ---
+    const eur = n => "€" + Math.round(n).toLocaleString();
+    const aud = n => "$" + Math.round(n).toLocaleString() + " AUD";
+
+    // --- Budget calc ---
+    function recalc(){
+      const rate = parseFloat(document.getElementById("rate").value || "0") || 0;
+      const stayEUR = STAYS.reduce((s, x) => s + x.nights * x.perNightEUR, 0);
+      const activitiesEUR = ACTIVITIES_EUR_PER_PERSON.reduce((s, x) => s + x, 0) * PEOPLE;
+      const diningEUR = DINING_EUR_PER_PERSON.reduce((s, x) => s + x, 0) * PEOPLE;
+      const totalEUR = stayEUR + activitiesEUR + diningEUR;
+
+      // Update rows
+      const rows = [
+        ["Accommodation (" + (STAYS.reduce((s,x)=>s+x.nights,0)) + " nights)", stayEUR],
+        ["Activities (" + ACTIVITIES_EUR_PER_PERSON.length + " bookings)", activitiesEUR],
+        ["Dining (" + DINING_EUR_PER_PERSON.length + " featured)", diningEUR],
+      ];
+      const rowsHtml = rows.map(([label, val]) => (
+        `<div style="display:flex;justify-content:space-between;margin:6px 0"><span class="small">${label}</span><span class="small"><b>${eur(val)}</b> <span class="muted">(${aud(val*rate)})</span></span></div>`
+      )).join("");
+      document.getElementById("costRows").innerHTML = rowsHtml;
+      document.getElementById("totalEur").textContent = eur(totalEUR);
+
+      // Converted
+      const groundAUD = Math.round(totalEUR * rate);
+      document.getElementById("audConverted").textContent = aud(groundAUD);
+
+      // Flights
+      const flightsAUD = FLIGHT_AUD_PER_PERSON_ROUNDTRIP * PEOPLE;
+      document.getElementById("flightsAud").textContent = aud(flightsAUD);
+      document.getElementById("kpiFlights").textContent = aud(flightsAUD);
+      document.getElementById("sumFlights").textContent = aud(flightsAUD);
+      document.getElementById("sumGround").textContent = aud(groundAUD);
+
+      const grand = flightsAUD + groundAUD;
+      document.getElementById("grandTotal").textContent = aud(grand);
+
+      const budgetPerPerson = 6000;
+      const within = grand <= budgetPerPerson * PEOPLE;
+      const flag = document.getElementById("budgetFlag");
+      flag.textContent = within ? "✅ Within budget" : "⚠️ Over budget — adjust flights/rate/activities";
+      flag.className = "small " + (within ? "budget-ok" : "budget-bad");
+    }
+
+    document.getElementById("rate").addEventListener("input", recalc);
+    recalc();
+  </script>
+</body>
+</html>
